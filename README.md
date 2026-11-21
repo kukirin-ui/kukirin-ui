@@ -8,6 +8,8 @@ I build offline-first Android apps and run local AI on phones. On XDA I go by te
 |---|---|
 | [Meridian](https://kukirin-ui.github.io/meridian-site/) | A connected Android ecosystem of five apps (Core, Chat, Gaming, Parallel, NullCloud). Downloads in [meridian-releases](https://github.com/kukirin-ui/meridian-releases), a tour in [meridian-showcase](https://github.com/kukirin-ui/meridian-showcase) |
 | [termuxSolutions](https://github.com/kukirin-ui/termuxSolutions) | My XDA answers in one place |
+| [minicpm-android-fieldtest](https://github.com/kukirin-ui/minicpm-android-fieldtest) | A field test of MiniCPM5-15B-A2.5B, written and run entirely on a Galaxy S26 in Termux, with every answer checked automatically |
+| [s26-llamacpp-tuning](https://github.com/kukirin-ui/s26-llamacpp-tuning) | llama.cpp builds, flags and settings measured on the Galaxy S26 (Exynos 2600) in Termux, with the scripts behind every number |
 | Nullcloud *(private)* | Run llama.cpp on your phone and chat from any browser, offline |
 | Meridian legacy *(private, archived)* | The first version: an Android command deck for Termux |
 
