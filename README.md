@@ -2,34 +2,41 @@ Hi, I'm Alen.
 
 I build offline-first Android apps and run local AI on phones. On XDA I go by termuxSolutions and answer questions about adb, fastboot, flashing, recoveries and getting Linux onto phones and tablets.
 
-Stuff I made:
-- [termuxSolutions](https://github.com/kukirin-ui/termuxSolutions): my XDA answers in one place
-- [Meridian](https://kukirin-ui.github.io/meridian-site/): a connected Android ecosystem of five apps, with releases in [meridian-releases](https://github.com/kukirin-ui/meridian-releases)
-- [Meridian (legacy)](https://github.com/kukirin-ui/Meridian): the first version, an Android command deck for Termux
-- [Nullcloud](https://github.com/kukirin-ui/Nullcloud): run llama.cpp on your phone and chat from any browser, offline
+## My projects
 
-Recent contributions:
+| Project | What it is |
+|---|---|
+| [Meridian](https://kukirin-ui.github.io/meridian-site/) | A connected Android ecosystem of five apps (Core, Chat, Gaming, Parallel, NullCloud). Downloads in [meridian-releases](https://github.com/kukirin-ui/meridian-releases), a tour in [meridian-showcase](https://github.com/kukirin-ui/meridian-showcase) |
+| [termuxSolutions](https://github.com/kukirin-ui/termuxSolutions) | My XDA answers in one place |
+| Nullcloud *(private)* | Run llama.cpp on your phone and chat from any browser, offline |
+| Meridian legacy *(private, archived)* | The first version: an Android command deck for Termux |
 
-Merged:
+## Fixes for other projects
+
+Bugs and docs I fixed in other people's projects. My copies of their repos (the forks on this profile) exist only to send these fixes.
+
+**Merged**
 - ggml-org/llama.cpp: [#32271](https://github.com/ggml-org/llama.cpp/pull/32271)
 - navidrome/navidrome: [#6438](https://github.com/navidrome/navidrome/pull/6438)
 - marktext/marktext: [#5778](https://github.com/marktext/marktext/pull/5778), [#5785](https://github.com/marktext/marktext/pull/5785)
 - huginn/huginn: [#3793](https://github.com/huginn/huginn/pull/3793)
-- tldr-pages/tldr: [#24723](https://github.com/tldr-pages/tldr/pull/24723), [#24728](https://github.com/tldr-pages/tldr/pull/24728), [#24735](https://github.com/tldr-pages/tldr/pull/24735)
+- tldr-pages/tldr: [#24723](https://github.com/tldr-pages/tldr/pull/24723), [#24727](https://github.com/tldr-pages/tldr/pull/24727), [#24728](https://github.com/tldr-pages/tldr/pull/24728), [#24735](https://github.com/tldr-pages/tldr/pull/24735)
 - voidcosmos/npkill: [#275](https://github.com/voidcosmos/npkill/pull/275)
 - LargeModGames/spotatui: [#860](https://github.com/LargeModGames/spotatui/pull/860), [#861](https://github.com/LargeModGames/spotatui/pull/861)
 - m87techlabs/slmkit: [#17](https://github.com/m87techlabs/slmkit/pull/17)
 - vault-genome/vaultgenome-core: [#74](https://github.com/vault-genome/vaultgenome-core/pull/74), [#80](https://github.com/vault-genome/vaultgenome-core/pull/80)
+- kabirvashisht4-glitch/Widgeto: [#12](https://github.com/kabirvashisht4-glitch/Widgeto/pull/12)
+- tangwenhai839-create/qingyu: [#12](https://github.com/tangwenhai839-create/qingyu/pull/12)
+- Fireiscoolsolo/canvas-lms-mcp-server: [#4](https://github.com/Fireiscoolsolo/canvas-lms-mcp-server/pull/4)
 
-In review:
+**In review**
 - ggml-org/llama.cpp: [#31483](https://github.com/ggml-org/llama.cpp/pull/31483)
 - termux/termux-app: [#5424](https://github.com/termux/termux-app/pull/5424)
 - termux/termux-api: [#932](https://github.com/termux/termux-api/pull/932)
-- tldr-pages/tldr: [#24727](https://github.com/tldr-pages/tldr/pull/24727)
 - helix-editor/helix: [#16429](https://github.com/helix-editor/helix/pull/16429)
 - heygen-com/hyperframes: [#5791](https://github.com/heygen-com/hyperframes/pull/5791)
 
-## Spotlight: npkill Android platform
+### Spotlight: npkill Android platform
 
 <table><tr><td>
 
@@ -47,7 +54,7 @@ On Termux, Node reports `process.platform` as `android`, so the file service loo
 
 Merged upstream by the npkill maintainer on 1 Nov 2026 ([#275](https://github.com/voidcosmos/npkill/pull/275)).
 
-## Spotlight: OpenClaw gateway under Termux proot
+### Spotlight: OpenClaw gateway under Termux proot
 
 <table><tr><td>
 
@@ -67,7 +74,7 @@ The maintainer found the real mechanism: proot fakes `/proc/self/ns/pid`, so `st
 <details>
 <summary>Closed, not merged</summary>
 
-## Spotlight: neovim `vim.pos` / `vim.range` docs
+### Spotlight: neovim `vim.pos` / `vim.range` docs
 
 <table><tr><td>
 
@@ -94,7 +101,7 @@ I also fixed `vim.range.to_mark()`, which said it returned an extmark range. It 
 
 The PR was closed without merging, but the fix is still there if anyone wants it.
 
-## Spotlight: Zig on old Android kernels (Termux)
+### Spotlight: Zig on old Android kernels (Termux)
 
 <table><tr><td>
 
@@ -113,7 +120,7 @@ On aarch64, Zig reads CPU ID registers with raw `mrs`. Kernels older than 4.11 d
 
 The same device then stopped on `statx`, a syscall that only exists from kernel 4.11. Zig dropped support for those kernels on purpose, and a maintainer preferred a full fix or none, so I closed the PR rather than carry a half fix.
 
-## Spotlight: Bootstrap card docs
+### Spotlight: Bootstrap card docs
 
 <table><tr><td>
 
@@ -132,7 +139,7 @@ In v6 `.card-title` and `.card-text` stopped adding styles on purpose, but the c
 
 A maintainer went with a shorter one-sentence version in [#43103](https://github.com/twbs/bootstrap/pull/43103), merged the same day, so mine was closed.
 
-## Spotlight: navidrome empty nested playlist groups
+### Spotlight: navidrome empty nested playlist groups
 
 <table><tr><td>
 
@@ -150,7 +157,7 @@ Smart playlists with an empty nested group were accepted on save but later faile
 
 Closed after no maintainer response for two weeks. Fix remains in the branch.
 
-## Spotlight: TheAlgorithms/Python call-non-callable
+### Spotlight: TheAlgorithms/Python call-non-callable
 
 <table><tr><td>
 
@@ -167,7 +174,7 @@ Closed after no maintainer response for two weeks. Fix remains in the branch.
 
 Closed after no further review. The change is still available.
 
-## Spotlight: Sway integer literal suffixes
+### Spotlight: Sway integer literal suffixes
 
 <table><tr><td>
 
@@ -184,7 +191,7 @@ Added a short section to the Sway book explaining integer literal type suffixes 
 
 Closed after no maintainer response. The docs change is still in the branch.
 
-## Spotlight: velikiy-moguchiy Linux CLI release
+### Spotlight: velikiy-moguchiy Linux CLI release
 
 <table><tr><td>
 
@@ -201,7 +208,7 @@ Added a Linux x86_64 job to the release workflow: builds the CLI, packs it as ta
 
 Closed after no response. The release job is still in the branch.
 
-## Spotlight: Atoll Linux build
+### Spotlight: Atoll Linux build
 
 <table><tr><td>
 
