@@ -10,7 +10,7 @@ I build offline-first Android apps and run local AI on phones. On XDA I go by te
 | [termuxSolutions](https://github.com/kukirin-ui/termuxSolutions) | My XDA answers in one place |
 | [minicpm-android-fieldtest](https://github.com/kukirin-ui/minicpm-android-fieldtest) | A field test of MiniCPM5-15B-A2.5B, written and run entirely on a Galaxy S26 in Termux, with every answer checked automatically |
 | [s26-llamacpp-tuning](https://github.com/kukirin-ui/s26-llamacpp-tuning) | llama.cpp builds, flags and settings measured on the Galaxy S26 (Exynos 2600) in Termux, with the scripts behind every number |
-| Nullcloud *(private)* | Run llama.cpp on your phone and chat from any browser, offline |
+| [Nullcloud](https://github.com/kukirin-ui/Nullcloud) | Private AI in your browser, powered by your phone: llama.cpp in Termux, chat at 127.0.0.1 in any browser, offline |
 | Meridian legacy *(private, archived)* | The first version: an Android command deck for Termux |
 
 ## Fixes for other projects
